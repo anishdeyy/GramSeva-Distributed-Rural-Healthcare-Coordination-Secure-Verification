@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "810144416671",
+    "project_id": "ashava-178a6",
+    "storage_bucket": "ashava-178a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810144416671:android:88b03469f0250eef62b3aa",
+        "android_client_info": {
+          "package_name": "com.example.ashava"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "810144416671-ps7l8k639s78dtpid5a7busfojuoq0jo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ashava",
+            "certificate_hash": "e57ced7a2ad0ccd064b682bc5b084c1c91e6936b"
+          }
+        },
+        {
+          "client_id": "810144416671-r2g1e0uh69kgg2elrdi1pj5qct77ic86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4-IsAfqIDN8m02ksLyxIH-fTx5tu3D80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "810144416671-r2g1e0uh69kgg2elrdi1pj5qct77ic86.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

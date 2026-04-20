@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFBF8"
+    tools:context=".asha_worker.AshaSignin">
+
+    <!-- Top decorative accent strip -->
+    <View
+        android:id="@+id/topAccent"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="#E65100"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="40dp">
+
+            <!-- Logo container with soft shadow card -->
+            <FrameLayout
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="20dp"
+                android:elevation="12dp"
+                android:background="@drawable/ic_launcher_background">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFFFFF"
+                    android:alpha="1.0"/>
+
+                <ImageView
+                    android:id="@+id/app_logo"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center"
+                    android:scaleType="fitCenter"
+                    android:src="@android:drawable/ic_menu_agenda"
+                    app:tint="#E65100"
+                    android:elevation="2dp"/>
+            </FrameLayout>
+
+            <!-- App title -->
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:letterSpacing="0.04"
+                android:text="ASHA Portal"
+                android:textColor="#BF360C"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:shadowColor="#20E65100"
+                android:shadowDx="0"
+                android:shadowDy="2"
+                android:shadowRadius="6"/>
+
+            <!-- Tagline -->
+            <TextView
+                android:id="@+id/tv_tagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="36dp"
+                android:letterSpacing="0.02"
+                android:text="Login to manage community requests"
+                android:textColor="#8D6E63"
+                android:textSize="14sp"/>
+
+            <!-- Form card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="6dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <!-- Worker Name -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_asha_name"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="Worker Name"
+                        app:boxCornerRadiusTopStart="14dp"
+                        app:boxCornerRadiusTopEnd="14dp"
+                        app:boxCornerRadiusBottomStart="14dp"
+                        app:boxCornerRadiusBottomEnd="14dp"
+                        app:boxStrokeWidth="1.5dp"
+                        app:boxStrokeWidthFocused="2.5dp"
+                        app:hintTextColor="#E65100"
+                        app:boxStrokeColor="#E65100"
+                        app:startIconDrawable="@android:drawable/ic_menu_myplaces"
+                        app:startIconTint="#FFCCBC">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etAshaName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textPersonName"
+                            android:padding="16dp"
+                            android:textSize="15sp"
+                            android:textColor="#3E2723"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- ASHA ID -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_asha_id"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="ASHA ID / Worker Code"
+                        app:boxCornerRadiusTopStart="14dp"
+                        app:boxCornerRadiusTopEnd="14dp"
+                        app:boxCornerRadiusBottomStart="14dp"
+                        app:boxCornerRadiusBottomEnd="14dp"
+                        app:boxStrokeWidth="1.5dp"
+                        app:boxStrokeWidthFocused="2.5dp"
+                        app:hintTextColor="#E65100"
+                        app:boxStrokeColor="#E65100"
+                        app:startIconDrawable="@android:drawable/ic_menu_info_details"
+                        app:startIconTint="#FFCCBC">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etAshaID"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="text"
+                            android:padding="16dp"
+                            android:textSize="15sp"
+                            android:textColor="#3E2723"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Phone -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_phone"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="Mobile Number"
+                        app:boxCornerRadiusTopStart="14dp"
+                        app:boxCornerRadiusTopEnd="14dp"
+                        app:boxCornerRadiusBottomStart="14dp"
+                        app:boxCornerRadiusBottomEnd="14dp"
+                        app:boxStrokeWidth="1.5dp"
+                        app:boxStrokeWidthFocused="2.5dp"
+                        app:hintTextColor="#E65100"
+                        app:boxStrokeColor="#E65100"
+                        app:startIconDrawable="@android:drawable/ic_menu_call"
+                        app:startIconTint="#FFCCBC">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etPhone"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="phone"
+                            android:padding="16dp"
+                            android:textSize="15sp"
+                            android:textColor="#3E2723"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Email -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_email"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="Email Address"
+                        app:boxCornerRadiusTopStart="14dp"
+                        app:boxCornerRadiusTopEnd="14dp"
+                        app:boxCornerRadiusBottomStart="14dp"
+                        app:boxCornerRadiusBottomEnd="14dp"
+                        app:boxStrokeWidth="1.5dp"
+                        app:boxStrokeWidthFocused="2.5dp"
+                        app:hintTextColor="#E65100"
+                        app:boxStrokeColor="#E65100"
+                        app:startIconDrawable="@android:drawable/ic_dialog_email"
+                        app:startIconTint="#FFCCBC">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textEmailAddress"
+                            android:padding="16dp"
+                            android:textSize="15sp"
+                            android:textColor="#3E2723"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Password -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_password"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:hint="Password"
+                        app:boxCornerRadiusTopStart="14dp"
+                        app:boxCornerRadiusTopEnd="14dp"
+                        app:boxCornerRadiusBottomStart="14dp"
+                        app:boxCornerRadiusBottomEnd="14dp"
+                        app:boxStrokeWidth="1.5dp"
+                        app:boxStrokeWidthFocused="2.5dp"
+                        app:hintTextColor="#E65100"
+                        app:boxStrokeColor="#E65100"
+                        app:passwordToggleEnabled="true"
+                        app:passwordToggleTint="#E65100"
+                        app:startIconDrawable="@android:drawable/ic_lock_lock"
+                        app:startIconTint="#FFCCBC">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etPassword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textPassword"
+                            android:padding="16dp"
+                            android:textSize="15sp"
+                            android:textColor="#3E2723"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Forgot Password — visible on login side, hidden during registration -->
+                    <TextView
+                        android:id="@+id/tvForgotPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="8dp"
+                        android:padding="8dp"
+                        android:text="Forgot Password?"
+                        android:textColor="#E65100"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:visibility="visible"
+                        android:background="?attr/selectableItemBackground"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Primary CTA button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAction"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Login / Register"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.04"
+                android:textColor="#FFFFFF"
+                android:elevation="4dp"
+                app:cornerRadius="16dp"
+                app:backgroundTint="#E65100"
+                app:rippleColor="#FF8A65"/>
+
+            <!-- Divider -->
+            <LinearLayout
+                android:id="@+id/divider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"
+                    android:background="#E0D5CF"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginEnd="14dp"
+                    android:text="OR"
+                    android:textColor="#BCAAA4"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.12"/>
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"
+                    android:background="#E0D5CF"/>
+            </LinearLayout>
+
+            <!-- Google Sign-In button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGoogleSignIn"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Continue with Google"
+                android:textColor="#5D4037"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.01"
+                app:cornerRadius="16dp"
+                app:icon="@drawable/common_full_open_on_phone"
+                app:iconGravity="textStart"
+                app:iconPadding="14dp"
+                app:iconTint="@null"
+                app:strokeColor="#E0D5CF"
+                app:strokeWidth="1.5dp"
+                app:rippleColor="#FBE9E7"/>
+
+            <!-- Toggle register/login -->
+            <TextView
+                android:id="@+id/tvToggleMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"
+                android:text="New Worker? Register Here"
+                android:textColor="#E65100"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.01"
+                android:background="?attr/selectableItemBackground"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Progress bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:indeterminateTint="#E65100"
+        android:elevation="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
